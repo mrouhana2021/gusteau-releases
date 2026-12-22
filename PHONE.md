@@ -31,6 +31,8 @@ pairing code and stays on your computer and your phone.
 - **STOP** stops what he's doing. The queue shows what's waiting; swipe an item away to remove it.
 - **Quick chips** above the box repeat requests you send often.
 - **Long-press** a message to copy it.
+- **Chats.** Like ChatGPT: the ☰ button lists your chats (search, open, rename, delete), + starts a new one. A chat is named after its first request; tap its name to rename it. Each request and its answers stay in the chat you asked from, and a new chat tells him it's a fresh topic. What you say on the computer lands in the chat that's open. Deleting a chat erases it from the phone only.
+- **Tasks tab.** Next to Chat: *To do* lists what's waiting, with the day and time you asked (or the time it's planned for), and the *Checklist* shows every finished task with its date, time, your request and what got done. **Clear history** at the bottom erases the checklist and the conversation on the phone only; your computer keeps its copy.
 - The dot in the header is green when your computer is reachable. He looks sleepy when it's off.
 
 ### Auto mode (when you're away)
@@ -79,6 +81,8 @@ code d'appairage et reste sur ton ordinateur et ton téléphone.
 - **STOP** arrête ce qu'il fait. La file montre ce qui attend ; glisse un élément pour le retirer.
 - **Les raccourcis** au-dessus de la case reprennent les demandes que tu envoies souvent.
 - **Appui long** sur un message pour le copier.
+- **Discussions.** Comme ChatGPT : le bouton ☰ liste tes discussions (chercher, ouvrir, renommer, supprimer), + en démarre une nouvelle. Une discussion prend le nom de sa première demande ; touche son nom pour le changer. Chaque demande et ses réponses restent dans la discussion d'où tu l'as envoyée, et une nouvelle discussion lui dit que c'est un nouveau sujet. Ce que tu dis sur l'ordinateur arrive dans la discussion ouverte. Supprimer une discussion l'efface du téléphone seulement.
+- **Onglet Tâches.** À côté de Discussion : *À faire* liste ce qui attend, avec le jour et l'heure de ta demande (ou l'heure prévue), et *Fait* montre chaque tâche finie avec sa date, son heure, ta demande et ce qui a été fait. **Effacer l'historique**, en bas, efface la checklist et la conversation sur le téléphone seulement ; ton ordinateur garde sa copie.
 - Le point en haut est vert quand ton ordinateur répond. Il a l'air endormi quand il est éteint.
 
 ### Le mode auto (quand tu es absent)
